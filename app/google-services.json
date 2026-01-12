@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275880841588",
+    "project_id": "sonitechnotification",
+    "storage_bucket": "sonitechnotification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275880841588:android:b426447aa5cc7395c25c21",
+        "android_client_info": {
+          "package_name": "com.sonitech.fcm.notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBJTHgMOCKSfQiI4y8OuWiEe26t2RKN_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

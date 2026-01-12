@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">FCMnotification</string>
+    <string name="notification">Notification</string>
+    <string name="create_notification">Create Notification</string>
+    <string name="create">Create</string>
+    <string name="title">Title</string>
+    <string name="short_description">Short Description</string>
+    <string name="long_description">Long Description</string>
+    <string name="feature">Feature</string>
+    <string name="app_url">Cross App Url</string>
+    <string name="icon">Icon</string>
+    <string name="cancel">Cancel</string>
+    <string name="send">Send</string>
+    <string name="delete">Delete</string>
+    <string name="select">Select</string>
+    <string name="edit">Edit</string>
+</resources>

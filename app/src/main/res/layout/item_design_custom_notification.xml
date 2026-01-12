@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/privacyCL"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:paddingVertical="@dimen/_12sdp"
+        app:layout_constraintTop_toTopOf="parent"
+        android:background="@drawable/rounded_white_with_stroke">
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/notificationIconIV"
+            android:layout_width="@dimen/_45sdp"
+            android:layout_height="@dimen/_45sdp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:src="@drawable/notification_icon"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/titleTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/title"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12ssp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:layout_marginStart="@dimen/_10sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/notificationIconIV"
+            app:layout_constraintTop_toTopOf="@id/notificationIconIV"
+            />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/shoertDesTV"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/short_description"
+            android:textColor="@color/grey"
+            android:textSize="@dimen/_10ssp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:layout_marginStart="@dimen/_10sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/notificationIconIV"
+            app:layout_constraintTop_toBottomOf="@id/titleTV"
+            />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/notificationFeatureIV"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_120sdp"
+            android:scaleType="fitXY"
+            app:layout_constraintStart_toStartOf="parent"
+            android:src="@drawable/notification_icon"
+            app:layout_constraintTop_toBottomOf="@id/notificationIconIV"/>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/crossCL"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:background="@drawable/less_rounded_purple_50_background"
+            android:padding="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/notificationFeatureIV"
+            >
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/urlTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/short_description"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_10ssp"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:layout_marginStart="@dimen/_10sdp"
+                app:layout_constraintTop_toTopOf="parent"
+                />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/editBtn"
+            android:layout_width="0dp"
+            app:layout_constraintWidth_percent="0.3"
+            android:layout_height="@dimen/_35sdp"
+            android:gravity="center"
+            android:text="@string/edit"
+            android:textColor="@color/purple_50"
+            android:textSize="@dimen/_12ssp"
+            android:maxLines="1"
+            android:background="@drawable/big_rounded_white_with_stroke"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:ellipsize="end"
+            android:layout_marginStart="@dimen/_10sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/crossCL"
+            />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/deleteBtn"
+            android:layout_width="0dp"
+            app:layout_constraintWidth_percent="0.3"
+            android:layout_height="@dimen/_35sdp"
+            android:gravity="center"
+            android:text="@string/delete"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12ssp"
+            android:maxLines="1"
+            android:background="@drawable/big_rounded_red_with_stroke"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:ellipsize="end"
+            android:layout_marginStart="@dimen/_10sdp"
+            app:layout_constraintStart_toEndOf="@id/editBtn"
+            app:layout_constraintTop_toBottomOf="@id/crossCL"
+            />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/sendBtn"
+            android:layout_width="0dp"
+            app:layout_constraintWidth_percent="0.3"
+            android:layout_height="@dimen/_35sdp"
+            android:text="@string/select"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12ssp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:background="@drawable/big_rounded_green_with_stroke"
+            android:layout_marginStart="@dimen/_10sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/crossCL"
+            />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
